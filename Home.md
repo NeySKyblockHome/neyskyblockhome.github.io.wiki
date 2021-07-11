@@ -1,1 +1,1 @@
-Welcome to the neyskyblockhome.github.io wiki!
+Welcome to the Ney’s Hypixel Skyblock Wiki
