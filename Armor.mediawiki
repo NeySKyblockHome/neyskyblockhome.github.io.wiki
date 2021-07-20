@@ -1,0 +1,75 @@
+<!--
+When editing this page these are the proper codes to use, colors can ONLY be altered when in the source editor, so be careful.
+If you don't know how to use these, just add the base information and I will add the formatting myself later. :) ~Meshka
+
+TEXT COLOR:   {{Green|TEXT HERE}}
+STAT NAME:  {{Stat|STAT NAME HERE}}
+RARITY:  {{R|RARITY HERE}}
+-->
+{{Stub|Missing some armor sets}}
+'''[[Armor]]''' is a category of equippable items, Helmets, Chestplates, Leggings, or Boots, that increase a player's stats when put into the Armor slot, often increasing stats including but not limited to {{stat|hp}}, {{stat|def}}, {{stat|str}}, {{Stat|cd}}, and {{stat|int}}. Some armor sets give full set bonuses for wearing the full set of armor. Armor can be [[Enchanted]] to increase stats/properties beyond what it already has. Some [[Enchantments]] give special effects, rather than stat boots. [[Reforging]] is another way to increase stats, where an item is put in an anvil with a [[Reforge Stones|Reforge Stone]] to modify it.
+
+==Armor Upgrades==
+These upgrades can be applied to any armor piece, increasing its [[stats]] and boosts.
+*'''[[Reforging|Reforges]]''' range in effects, with the power of the reforge depending on the [[Rarity]] of the item. Listed below is a small subset of the most popular armor [[Reforging|reforges]]. Reforges cost more [[Coins]] to apply at higher rarities. 
+*'''[[Enchantments]]''' - Grant a variety of effects and stat boosts/bonuses, some of which effect [[stats]] directly (listed below), while others apply non-stat bonuses. 
+*'''[[Hot Potato Book]]s''' - Grant +4 {{stat|hp}} and +2 {{stat|def}} each. Can be applied up to 10 times on a piece of armor, granting up to +40 {{stat|hp}} and +20 {{stat|def}}.
+*'''[[Fuming Potato Book]]s''' - Grant +4 {{stat|hp}} and +2 {{stat|def}} each. Can be applied up to 5 times on a piece of armor, granting up to +20 {{stat|hp}} and +10 {{stat|def}} on top of the bonus from [[Hot Potato Book]].
+*'''[[Recombobulator 3000]] - Upgrades the rarity of an armor piece by 1 tier, thus amplifying its reforge to the next rarity.'''
+
+===Armor Upgrades===
+{{Coll S B|id=Armor|name=Show/Hide List of Armor Upgrades}}
+{{Coll S|id=Armor|
+{{OptionalTabber
+|name1=Common|body1={{Armor Upgrades|rarity=c|hide_used=true|hide_button=true}}
+|name2=Uncommon|body2={{Armor Upgrades|rarity=u|hide_used=true|hide_button=true}}
+|name3=Rare|body3={{Armor Upgrades|rarity=r|hide_used=true|hide_button=true}}
+|name4=Epic|body4={{Armor Upgrades|rarity=e|hide_used=true|hide_button=true}}
+|name5=Legendary|body5={{Armor Upgrades|rarity=l|hide_used=true|hide_button=true}}
+}}}}
+
+==Armor==
+<div style="position:relative;"><tabber>
+|-|Armor Sets={{TabberLinks|Armor/Sets|heading=Armor Sets}}
+|-|Dungeon Sets={{TabberLinks|Armor/Dungeon Sets|heading=Dungeon Sets}}
+|-|Helmets={{TabberLinks|Armor/Helmets|heading=Helmets}}
+|-|Chestplates={{TabberLinks|Armor/Chestplates|heading=Chestplates}}
+|-|Leggings={{TabberLinks|Armor/Leggings|heading=Leggings}}
+|-|Boots={{TabberLinks|Armor/Boots|heading=Boots}}
+</tabber></div>
+
+==Unreleased / Admin==
+{{Main|Admin-only}}
+*{{ID|Anubis}} ([[Helmet]])
+*{{ID|The Fast}} ([[Helmet]])
+*{{ID|Boss (helmet)|Boss}} ([[Helmet]])
+*{{ID|Kindred}} ([[Helmet]])
+*{{ID|Emperor Head}} ([[Helmet]])
+*{{ID|Arenjey God}} ([[Helmet]])
+*[[File:Titan's Armor.png|21px|link=Titan's Armor]] [[Titan's Armor]]
+*{{ID|Armor of the Stars}}
+
+== Formulas ==
+The formula for [[Effective Health]] Points or EHP for short:
+
+<math> HP \times \left(\frac{DEF}{100} + 1\right) </math>
+
+The formula for Damage Reduction as a percentage:
+
+<math> \frac{DEF}{DEF + 100} \times 100% </math>
+
+{{Armors}}
+
+[[es:Armadura]][[fr:Armure]][[ru:Броня]][[ko:갑옷]][[zh:盔甲]][[ja:防具]]
+[[Category:Mechanics]]
+[[Category:Items]]
+[[Category:Armor Sets]]
+[[Category:Pages with math equations]]
+[[Category:Defense]]
+[[Category:Common items]]
+[[Category:Uncommon items]]
+[[Category:Rare items]]
+[[Category:Epic items]]
+[[Category:Legendary items]]
+[[Category:Health]]
+[[Category:Weapons]]
